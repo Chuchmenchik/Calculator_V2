@@ -2,9 +2,10 @@ Fake Hack PvP — структура файлов
 
 1. Fake Hack/FakeHackConfig.lua — общая конфигурация. Значение FovRadius по умолчанию: 75 пикселей.
 2. Fake Hack/FakeHackState.lua — общее изменяемое состояние функций.
-3. Fake Hack/FakeHackPvP.client.lua — LocalScript-загрузчик для StarterPlayer/StarterPlayerScripts.
-4. Fake Hack/Modules — общий UI и поиск целей.
-5. Fake Hack/Features — отдельные ModuleScript-файлы функций.
+3. Fake Hack/Launcher.client.lua — общий LocalScript-загрузчик для StarterPlayer/StarterPlayerScripts.
+4. Fake Hack/FakeHackRuntime.lua — единый runtime, который подключает все функции.
+5. Fake Hack/Modules — общий UI и поиск целей.
+6. Fake Hack/Features — отдельные ModuleScript-файлы функций.
 
 Реализованные группы функций:
 - Combat: Aimbot, TriggerBot, FOV, скорость наведения, выбор части тела, keybind/always active, wall/team/bots checks, AntiRecoil.
