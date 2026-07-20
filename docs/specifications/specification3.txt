@@ -1,0 +1,18 @@
+Fake Hack PvP — структура файлов
+
+1. Fake Hack/FakeHackConfig.lua — общая конфигурация. Значение FovRadius по умолчанию: 75 пикселей.
+2. Fake Hack/FakeHackState.lua — общее изменяемое состояние функций.
+3. Fake Hack/FakeHackPvP.client.lua — LocalScript-загрузчик для StarterPlayer/StarterPlayerScripts.
+4. Fake Hack/Modules — общий UI и поиск целей.
+5. Fake Hack/Features — отдельные ModuleScript-файлы функций.
+
+Реализованные группы функций:
+- Combat: Aimbot, TriggerBot, FOV, скорость наведения, выбор части тела, keybind/always active, wall/team/bots checks, AntiRecoil.
+- Visuals: ESP сквозь стены, Chams, FOV-круг, цветовая индикация цели (синий в поле зрения, красный при наведении), отдельные rainbow-переключатели.
+- Player: WalkSpeed, Fly, Noclip, BunnyHop с настройкой числа прыжков и скорости, SpinBot с настройкой скорости.
+- Rage: RageBot вне FOV с wall/team checks и AutoShot.
+- Connection: Fake Lag, Fake Ping, Rejoin Server и Server Hop.
+
+Каждый файл из Features подключается загрузчиком через require и получает один общий Config/State, поэтому функции можно хранить и версионировать отдельно, не разрывая их взаимодействие.
+
+Клавиша меню — RightControl. Начальные клавиши AimBot/TriggerBot/Fly/Noclip: X/V/F/N; их можно переназначить в меню. Скрипт предназначен для собственной Roblox-игры/демо; серверная валидация должна оставаться авторитетной.
